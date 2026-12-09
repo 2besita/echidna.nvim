@@ -98,7 +98,6 @@ palettes['echidna-symphyotrichum'] = {
 	background          = "#1B1B1F",
 	background_high     = "#27262B",
 	background_higher   = "#393840",
-	foreground          = "#f2f2f2",
 	grey                = "#656D85",
 	dark_grey           = "#4C5263",
 	foreground          = "#f2f2f2",
