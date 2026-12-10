@@ -40,7 +40,7 @@ local function set_groups(p)
 		SnacksPickerBox                         = { fg = p.foreground, bg = p.background },
 
 		Normal                                  = { fg = p.foreground, bg = bg },
-		LineNr                                  = { fg = p.grey },
+		LineNr                                  = { fg = p.foreground_accent },
 		ColorColumn                             = { bg = utils.shade(p.color6, 0.5, p.background_low) },
 		Conceal                                 = {},
 		Cursor                                  = { fg = p.background_low, bg = p.foreground },
@@ -85,7 +85,7 @@ local function set_groups(p)
 		Question                                = { fg = p.color12 },
 		QuickFixLine                            = { fg = p.color5 },
 		SpecialKey                              = { fg = p.color9 },
-		StatusLine                              = { fg = p.foreground, bg = bg },
+		StatusLine                              = { fg = p.foreground, bg = background_higher },
 		StatusLineNC                            = { fg = p.grey, bg = p.background_high },
 		WinBar                                  = { fg = p.foreground, bg = bg },
 		WinBarNC                                = { fg = p.grey, bg = bg },
