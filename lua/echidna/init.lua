@@ -40,8 +40,8 @@ local function set_groups(p)
 		SnacksPickerBox                         = { fg = p.foreground, bg = p.background },
 
 		Normal                                  = { fg = p.foreground, bg = bg },
-		LineNr                                  = { fg = p.foreground_accent },
-		ColorColumn                             = { bg = utils.shade(p.color6, 0.5, p.background_low) },
+		LineNr                                  = { fg = p.grey },
+		ColorColumn                             = { bg = p.background },
 		Conceal                                 = {},
 		Cursor                                  = { fg = p.background_low, bg = p.foreground },
 		lCursor                                 = { link = "Cursor" },
@@ -85,8 +85,8 @@ local function set_groups(p)
 		Question                                = { fg = p.color12 },
 		QuickFixLine                            = { fg = p.color5 },
 		SpecialKey                              = { fg = p.color9 },
-		StatusLine                              = { fg = p.foreground_accent, bg = p.background_higher },
-		StatusLineNC                            = { fg = p.foreground_accent, bg = p.background_higher },
+		StatusLine                              = { fg = p.foreground_accent, bg = p.background },
+		StatusLineNC                            = { fg = p.foreground_accent, bg = p.background },
 		WinBar                                  = { fg = p.foreground, bg = bg },
 		WinBarNC                                = { fg = p.grey, bg = bg },
 		TabLine                                 = { bg = p.background_high, fg = p.grey },
@@ -108,7 +108,7 @@ local function set_groups(p)
 
 		String                                  = { fg = p.color11, italic = config.italics.strings or false },
 		Character                               = { fg = p.color11 },
-		Number                                  = { fg = p.grey },
+		Number                                  = { fg = p.colo5 },
 		Boolean                                 = { fg = p.color6 },
 		Float                                   = { link = "Number" },
 
