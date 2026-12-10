@@ -108,7 +108,7 @@ local function set_groups(p)
 
 		String                                  = { fg = p.color11, italic = config.italics.strings or false },
 		Character                               = { fg = p.color11 },
-		Number                                  = { fg = p.color5 },
+		Number                                  = { fg = p.grey },
 		Boolean                                 = { fg = p.color6 },
 		Float                                   = { link = "Number" },
 
